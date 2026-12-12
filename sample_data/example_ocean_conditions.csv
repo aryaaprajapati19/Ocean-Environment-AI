@@ -1,0 +1,4 @@
+region,season,temperature_c,salinity_psu,ph,dissolved_oxygen_mg_l,turbidity_ntu,nitrate_mg_l,phosphate_mg_l,chlorophyll_ug_l,microplastic_particles_m3,biodiversity_index,public_exposure_people_day,economic_activity_index
+Coastal,Spring,19.0,33.0,8.08,7.1,4.8,0.8,0.16,3.5,13.0,0.7,4500.0,62.0
+Harbor,Summer,28.0,30.0,7.7,4.0,17.0,2.0,0.34,7.0,38.0,0.35,7800.0,82.0
+Reef,Summer,31.0,35.0,7.22,2.5,31.0,4.5,0.85,12.0,83.0,0.14,1100.0,38.0
